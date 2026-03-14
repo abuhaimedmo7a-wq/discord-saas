@@ -1,0 +1,12 @@
+node_modules
+.next
+dist
+coverage
+.env
+.env.local
+.turbo
+*.log
+frontend/.next
+backend/dist
+bot/dist
+

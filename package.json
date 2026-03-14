@@ -1,0 +1,27 @@
+{
+  "name": "discord-saas-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "bot"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "server": "npm run dev --workspace backend",
+    "bot": "npm run dev --workspace bot",
+    "dev:all": "concurrently -n web,api,bot -c cyan,green,yellow \"npm run dev --workspace frontend\" \"npm run dev --workspace backend\" \"npm run dev --workspace bot\"",
+    "seed": "tsx scripts/seed-demo.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "mongoose": "^8.6.1",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}
+
